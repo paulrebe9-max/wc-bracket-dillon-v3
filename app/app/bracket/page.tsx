@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from 'react'
 
-import { supabase } from '../../../lib/supabase'
-import type { Team } from '../../../lib/supabase'
-import GroupStage from './components/GroupStage'
-import KnockoutBracket from './components/KnockoutBracket'
+import { supabase } from '../../lib/supabase'
+import type { Team } from '../../lib/supabase'
+import GroupStage from '../components/GroupStage'
+import KnockoutBracket from '../components/KnockoutBracket'
 
 const LOCK_TIME = new Date('2026-06-11T19:00:00Z')
 const GROUPS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L']

@@ -1,8 +1,8 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { supabase } from '../lib/supabase'
-import type { Pool } from '../lib/supabase'
+import { supabase } from './lib/supabase'
+import type { Pool } from './lib/supabase'
 import Register from './app/components/Register'
 const LOCK_TIME = new Date('2026-06-11T19:00:00Z')
 
