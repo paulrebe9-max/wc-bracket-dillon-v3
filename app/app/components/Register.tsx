@@ -1,7 +1,7 @@
 'use client';
 
-import { supabase } from '../../lib/supabase'
-import type { Pool } from '../../lib/supabase'
+import { supabase } from '../../../lib/supabase'
+import type { Pool } from '../../../lib/supabase'
 import type { Pool } from '../../../lib/supabase'
 
 export default function Register({

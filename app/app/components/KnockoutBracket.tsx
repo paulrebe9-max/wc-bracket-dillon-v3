@@ -1,6 +1,6 @@
 'use client'
 
-import type { Team } from '../../lib/supabase'
+import type { Team } from '../../../lib/supabase'
 
 function MatchCard({
   teamA,

@@ -18,7 +18,7 @@ import {
   verticalListSortingStrategy,
 } from '@dnd-kit/sortable'
 import { CSS } from '@dnd-kit/utilities'
-import type { Team } from '../../lib/supabase'
+import type { Team } from '../../../lib/supabase'
 
 function SortableTeam({
   team,

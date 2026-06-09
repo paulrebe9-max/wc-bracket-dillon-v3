@@ -1,7 +1,7 @@
 'use client'
 
-import { supabase } from '../../lib/supabase'
-import type { Entry, Team } from '../../lib/supabase'
+import { supabase } from '../../../lib/supabase'
+import type { Entry, Team } from '../../../lib/supabase'
 
 const LOCK_TIME = new Date('2026-06-11T19:00:00Z')
 

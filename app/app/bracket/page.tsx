@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react'
 
-import { supabase } from '../../lib/supabase'
-import type { Team } from '../../lib/supabase'
+import { supabase } from '../../../lib/supabase'
+import type { Team } from '../../../lib/supabase'
 import GroupStage from '../components/GroupStage'
 import KnockoutBracket from '../components/KnockoutBracket'
 
